@@ -268,4 +268,4 @@ for a better looks,I put the document on github:
 
 https://github.com/lua511/soft-vr-engine/wiki/Readme.md.txt
 
-I promise,the content on github is as same as this document.
+<strike>I promise,the content on github is as same as this document.</strike>**now the document which is on github is an extension of the document which is shipped by the unity package.**
